@@ -20,7 +20,7 @@ When you access our Game, we automatically collect information such as your devi
 ### 2.1  To Provide and Improve Our Services
 We use your information to operate, maintain, and improve our Game, including providing customer support and responding to your inquiries.
 
-### 2.1  For Analytics and Research
+### 2.2  For Analytics and Research
 We use non-personal information for analytical purposes to understand how our Game is used, identify trends, and improve our services.
 
 
