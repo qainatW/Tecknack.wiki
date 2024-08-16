@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective Date: 20 July, 2024
+Effective Date: 16 August, 2024
 
 Welcome to the Tecknack Games! This Privacy Policy explains how Tecknack collects, uses, discloses, and protects information that applies to our mobile games available on the Google Play Store or App store.
 
@@ -33,7 +33,7 @@ We may share your information with third-party service providers that help us op
 We may disclose your information if required by law or in response to a valid request by public authorities, including to meet national security or law enforcement requirements.
 
 ## 4. Children’s Privacy
-Our Game is not intended for children under the age of 12. 
+Our Game is not intended for children under the age of 5. 
 
 ## 5. Changes to This Privacy Policy
 We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the effective date at the top. Your continued use of the Game after such changes constitutes your acceptance of the new Privacy Policy.
